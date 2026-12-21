@@ -1,8 +1,8 @@
 {
-  "ts": "2026-12-20T22:56:22+00:00",
+  "ts": "2026-12-21T01:43:55+00:00",
   "estancia_dias": 335,
-  "check_in": "2027-01-19",
-  "check_out": "2027-12-20",
+  "check_in": "2027-01-20",
+  "check_out": "2027-12-21",
   "unidades": [
     {
       "id": "1321",
@@ -23,7 +23,7 @@
       "eur_noche": 100.0,
       "min_stay_dias": 61,
       "max_stay_dias": 362,
-      "disponible": false,
+      "disponible": true,
       "limpieza_eur": 0,
       "estado": "reservable",
       "fuente": "api"
