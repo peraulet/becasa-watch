@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-23T14:29:14+00:00",
+  "ts": "2026-12-23T20:04:55+00:00",
   "estancia_dias": 335,
   "check_in": "2027-01-22",
   "check_out": "2027-12-23",
@@ -185,8 +185,20 @@
       "fuente": "html"
     }
   ],
-  "tramos_duracion": {},
-  "promos_web": [],
+  "tramos_duracion": {
+    "none": 893.0,
+    "m2_3": 1111.0,
+    "m4_6": 1111.0,
+    "m7_9": 1024.0,
+    "m10_12": 893.0
+  },
+  "promos_web": [
+    "Ahorra hasta 221€/mes (a partir de 2 meses)",
+    "Ahorra hasta 120€/mes (a partir de 7 meses)",
+    "Ahorra hasta 101€/mes (a partir de 10 meses)",
+    "ahorrar hasta 250€",
+    "10% de descuento"
+  ],
   "promos_cms": [
     {
       "url": "https://cmseditor.becasaapartments.com/wp-content/uploads/2026/04/BCV-Promocion-30-04-2026.pdf",
